@@ -7,3 +7,5 @@ match color:
         print("Look")
     case "Red":
         print("Stop")
+    case _:
+        print('Default case')

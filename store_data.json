@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Aarav Sharma", "rating": 4.5, "feedback": "Great service, very smooth experience.", "age": 24 },
+  { "id": 2, "name": "Priya Das", "rating": 3.8, "feedback": "Good overall, but delivery was a little late.", "age": 29 },
+  { "id": 3, "name": "Rahul Verma", "rating": 5, "feedback": "Excellent quality. Highly recommended.", "age": 35 },
+  { "id": 4, "name": "Ananya Gogoi", "rating": 2.9, "feedback": "Average product, needs improvement.", "age": 21 },
+  { "id": 5, "name": "Karan Mehta", "rating": 4.2, "feedback": "Easy to use and good value for money.", "age": 31 },
+  { "id": 6, "name": "Sneha Reddy", "rating": 3.5, "feedback": "Support team was helpful, but the app is slow.", "age": 27 },
+  { "id": 7, "name": "Imran Khan", "rating": 4.8, "feedback": "Fast response and very friendly staff.", "age": 42 },
+  { "id": 8, "name": "Pooja Nair", "rating": 1.8, "feedback": "Not satisfied. The item arrived damaged.", "age": 23 },
+  { "id": 9, "name": "Vikram Singh", "rating": 4.0, "feedback": "Works as described. Happy with the purchase.", "age": 38 },
+  { "id": 10, "name": "Meera Iyer", "rating": 4.6, "feedback": "Clean design and very easy to navigate.", "age": 26 }
+]
